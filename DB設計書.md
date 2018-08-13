@@ -12,7 +12,10 @@
 | event | id          | int(11)      | NO   | PK  | NULL    |      |
 |       | event-name  | varchar(255) | NO   |     | NULL    |      |
 |       | description | varchar(255) | NO   |     | NULL    |      |
-
+|       | area        | varchar(255) | NO   |     | NULL    |      |
+|       | start_time  | datetime     | NO   |     | NULL    |      |
+|       | end_time    | datetme      | NO   |     | NULL    |      |
+   
 ## scheduleテーブル
 | Table    | Field      | Type     | Null | Key           | Default | 備考 |
 |----------|------------|----------|------|---------------|---------|------|
